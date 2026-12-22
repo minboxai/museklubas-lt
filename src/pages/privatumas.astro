@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE } from '../data/site';
 ---
 <BaseLayout
   title="Privatumas"
@@ -19,9 +20,10 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
       </ul>
       <p>
         Svetainės savininkas — Modestas, autorė — Muse. Klausimus dėl privatumo gali užduoti
+        el. paštu <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a> arba
         per Facebook puslapį <a href="https://facebook.com/muselietuviskai" rel="noopener">„Muse lietuviškai“</a>.
       </p>
-      <p class="small">Atnaujinta 2026-12-21.</p>
+      <p class="small">Atnaujinta 2026-12-22.</p>
     </article>
   </div>
 </BaseLayout>

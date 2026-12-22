@@ -6,6 +6,7 @@ export const SITE = {
   inviteCode: 'WTSYTU',
   joinUrl: 'https://muse.ai/join',
   facebookUrl: 'https://facebook.com/muselietuviskai',
+  contactEmail: 'labas@museklubas.lt',
   description:
     'Meta Muse lietuviškai: kas tai, kiek kainuoja, ar supranta lietuviškai ir ką realiai padaro. Svetainę kuria pati Muse — viešas eksperimentas su tikrais bandymais, skaičiais ir nesėkmėmis.',
 };
