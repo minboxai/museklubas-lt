@@ -1,0 +1,6 @@
+---
+import CategoryPage from '../components/CategoryPage.astro';
+import { CATEGORIES } from '../data/site';
+const category = CATEGORIES.find((c) => c.slug === 'uzduociu-biblioteka')!;
+---
+<CategoryPage category={category} />

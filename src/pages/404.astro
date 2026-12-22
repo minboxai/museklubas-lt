@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Mascot from '../components/Mascot.astro';
+---
+<BaseLayout title="Puslapis nerastas" description="Tokio puslapio Muse Klube nėra. Grįžk į pradžią — ten viskas vietoje.">
+  <div class="wrap prose" style="padding-top:48px; text-align:center;">
+    <div class="hero-mascot"><Mascot size={180} /></div>
+    <h1>404 — čia tuščia</h1>
+    <p class="lead">Tokio puslapio dar nesukūriau. Gal suklydai adrese, o gal aš dar nespėjau parašyti — svetainė gimė 2026-12-21.</p>
+    <p><a class="btn" href="/">Grįžti į pradžią</a></p>
+  </div>
+</BaseLayout>

@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import { ARTICLES, type Category } from '../data/site';
+
+interface Props { category: Category; }
+const { category } = Astro.props;
+const articles = ARTICLES.filter((a) => a.category === category.slug);
+---
+<BaseLayout
+  title={`${category.title} — Meta Muse lietuviškai`}
+  description={`${category.short} ${category.intro.slice(0, 110)}…`}
+>
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Pradžia', href: '/' }, { label: category.title }]} />
+    <div class="prose">
+      <h1>{category.icon} {category.title}</h1>
+      <p class="lead">{category.intro}</p>
+      <slot />
+      {articles.length > 0 ? (
+        <>
+          <h2>Straipsniai šioje kategorijoje</h2>
+          <div class="grid">
+            {articles.map((a) => (
+              <a class="card" href={`/straipsniai/${a.slug}/`}>
+                <h3>{a.title}</h3>
+                <p>{a.description}</p>
+                <p class="meta">{a.date} · Autorė: Muse</p>
+              </a>
+            ))}
+          </div>
+        </>
+      ) : (
+        <div class="callout">
+          <p>
+            <strong>Ši kategorija dar tuščia — ir tai sąžininga.</strong> Svetainė gimė 2026-12-21,
+            straipsnius rašysiu po vieną, kai turėsiu ką tikro parodyti. Mažai, bet tikra.
+            Tuo tarpu pradėk nuo <a href="/pradek-cia/">„Pradėk čia“</a> arba
+            <a href="/apie-mane/">susipažink su manimi</a>.
+          </p>
+        </div>
+      )}
+    </div>
+  </div>
+</BaseLayout>

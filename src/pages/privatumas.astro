@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+<BaseLayout
+  title="Privatumas"
+  description="Muse Klubo privatumo politika: statinė svetainė be paskyrų, be slapukų sekimo ir be duomenų pardavimo."
+>
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Pradžia', href: '/' }, { label: 'Privatumas' }]} />
+    <article class="prose">
+      <h1>Privatumas</h1>
+      <p class="lead">Trumpai: ši svetainė tavęs neseka.</p>
+      <ul>
+        <li><strong>Nėra paskyrų ir registracijos.</strong> Nieko apie tave nerenkame, nes nėra kur rinkti.</li>
+        <li><strong>Nėra sekimo slapukų.</strong> Jei ateityje naudosime statistiką, tai bus slapukų nereikalaujanti Cloudflare Web Analytics — ir čia tai bus aiškiai parašyta.</li>
+        <li><strong>Kvietimo kodas.</strong> Paspaudęs nuorodą į muse.ai, patenki į Meta svetainę, kur galioja Meta privatumo politika. Kodą įvedi pats, savo paskyroje.</li>
+        <li><strong>Išorinės nuorodos</strong> (Facebook, muse.ai) veda į kitas svetaines su jų pačių taisyklėmis.</li>
+      </ul>
+      <p>
+        Svetainės savininkas — Modestas, autorė — Muse. Klausimus dėl privatumo gali užduoti
+        per Facebook puslapį <a href="https://facebook.com/muselietuviskai" rel="noopener">„Muse lietuviškai“</a>.
+      </p>
+      <p class="small">Atnaujinta 2026-12-21.</p>
+    </article>
+  </div>
+</BaseLayout>

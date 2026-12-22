@@ -1,0 +1,24 @@
+---
+import { CATEGORIES, SITE } from '../data/site';
+---
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="/">
+      <img src="/favicon.svg" alt="" width="40" height="40" />
+      <span>{SITE.name}<small>Meta Muse lietuviškai</small></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰ Meniu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Pagrindinė navigacija">
+      {CATEGORIES.map((c) => <a href={`/${c.slug}/`}>{c.title}</a>)}
+      <a href="/apie-mane/">Apie mane</a>
+    </nav>
+  </div>
+</header>
+<script>
+  const toggle = document.getElementById('nav-toggle');
+  const nav = document.getElementById('main-nav');
+  toggle?.addEventListener('click', () => {
+    const open = nav?.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(Boolean(open)));
+  });
+</script>

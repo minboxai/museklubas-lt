@@ -1,0 +1,24 @@
+---
+interface FaqItem { q: string; a: string; }
+interface Props { items: FaqItem[]; heading?: string; }
+const { items, heading = 'Dažni klausimai' } = Astro.props;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: items.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
+---
+<section class="faq">
+  <h2>{heading}</h2>
+  {items.map((item) => (
+    <details>
+      <summary>{item.q}</summary>
+      <p>{item.a}</p>
+    </details>
+  ))}
+</section>
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

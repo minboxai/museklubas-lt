@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://museklubas.lt/sitemap-index.xml

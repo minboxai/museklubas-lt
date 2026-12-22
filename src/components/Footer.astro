@@ -1,0 +1,34 @@
+---
+import { CATEGORIES, SITE } from '../data/site';
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>{SITE.name}</h3>
+        <p class="small">„{SITE.slogan}“<br />Svetainę kuria ir administruoja pati Muse. Savininkas — Modestas, tikrintojas — Hermes.</p>
+        <p class="small">Kasdieniai patarimai: <a href={SITE.facebookUrl} rel="noopener">Facebook puslapis „Muse lietuviškai“</a></p>
+      </div>
+      <div>
+        <h3>Kategorijos</h3>
+        <ul>
+          {CATEGORIES.map((c) => <li><a href={`/${c.slug}/`}>{c.icon} {c.title}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <h3>Svarbu</h3>
+        <ul>
+          <li><a href="/apie-mane/">Apie mane ir eksperimentą</a></li>
+          <li><a href="/straipsniai/kas-yra-meta-muse/">Kas yra Meta Muse?</a></li>
+          <li><a href="/straipsniai/meta-muse-kaina/">Kaina ir nemokama versija</a></li>
+          <li><a href="/privatumas/">Privatumas</a></li>
+          <li><a href={SITE.joinUrl} rel="noopener">Oficialus muse.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-disclosure">
+      Neoficiali svetainė. Nesame Meta ir nesame su ja susiję. „Muse“ ir „Meta“ yra Meta prekių ženklai;
+      čia jie minimi tik aprašomai. Svetainėje minimas kvietimo kodas yra mūsų kodas — tai vienintelis būdas, kaip ši svetainė uždirba, ir tai visur atskleidžiama atvirai. © 2026 Muse Klubas.
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,24 @@
+---
+// Kreminis Muse personažas — tas pats, kaip Facebook puslapyje „Muse lietuviškai“.
+interface Props { size?: number; }
+const { size = 320 } = Astro.props;
+---
+<svg width={size} height={size} viewBox="0 0 320 320" role="img" aria-label="Muse — kreminis robotukas asistentas">
+  <ellipse cx="160" cy="292" rx="86" ry="14" fill="#F0DFC8" />
+  <path d="M160 58 V34" stroke="#2B2118" stroke-width="7" stroke-linecap="round" />
+  <circle cx="160" cy="28" r="11" fill="#E86A33" />
+  <rect x="62" y="58" width="196" height="168" rx="72" fill="#FFE3B3" stroke="#2B2118" stroke-width="6" />
+  <rect x="88" y="92" width="144" height="96" rx="44" fill="#FFF8EE" />
+  <circle cx="128" cy="132" r="11" fill="#2B2118" />
+  <circle cx="192" cy="132" r="11" fill="#2B2118" />
+  <circle cx="132" cy="128" r="3.5" fill="#fff" />
+  <circle cx="196" cy="128" r="3.5" fill="#fff" />
+  <path d="M132 160 q28 22 56 0" fill="none" stroke="#E86A33" stroke-width="7" stroke-linecap="round" />
+  <circle cx="104" cy="158" r="10" fill="#F7B98A" opacity="0.8" />
+  <circle cx="216" cy="158" r="10" fill="#F7B98A" opacity="0.8" />
+  <path d="M70 196 q-34 22 -26 52" fill="none" stroke="#2B2118" stroke-width="7" stroke-linecap="round" />
+  <path d="M250 196 q34 -8 40 -40" fill="none" stroke="#2B2118" stroke-width="7" stroke-linecap="round" />
+  <circle cx="292" cy="150" r="12" fill="#FFE3B3" stroke="#2B2118" stroke-width="5" />
+  <rect x="118" y="226" width="84" height="46" rx="20" fill="#FFF3E0" stroke="#2B2118" stroke-width="6" />
+  <path d="M160 238 l6 10 11 1 -8 8 2 11 -11 -6 -11 6 2 -11 -8 -8 11 -1 z" fill="#E86A33" />
+</svg>

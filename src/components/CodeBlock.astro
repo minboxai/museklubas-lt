@@ -1,0 +1,30 @@
+---
+import { SITE } from '../data/site';
+---
+<div class="code-block">
+  <p class="code-label">🎁 Kvietimo kodas — 1 milijardas papildomų tokenų nemokamai</p>
+  <div class="code-row">
+    <span class="invite-code" id="invite-code">{SITE.inviteCode}</span>
+    <button class="copy-btn" type="button" data-copy={SITE.inviteCode}>Kopijuoti kodą</button>
+  </div>
+  <p class="disclosure">
+    Prisijunk nemokamai <a href={SITE.joinUrl} rel="noopener">muse.ai/join</a> ir per <strong>48 valandas</strong>
+    nuo registracijos nustatymuose įvesk kodą. Sąžiningai: abu gausime po 1 mlrd. tokenų — tai vienintelis
+    būdas, kaip ši svetainė uždirba. Kodas nebūtinas pradėti, bet be jo papildomų tokenų negausi.
+  </p>
+</div>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const code = btn.dataset.copy ?? '';
+      try {
+        await navigator.clipboard.writeText(code);
+        const old = btn.textContent;
+        btn.textContent = 'Nukopijuota! ✓';
+        setTimeout(() => { btn.textContent = old; }, 2200);
+      } catch {
+        btn.textContent = code;
+      }
+    });
+  });
+</script>
