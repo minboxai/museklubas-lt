@@ -9,7 +9,7 @@ const articles = ARTICLES.filter((a) => a.category === category.slug);
 ---
 <BaseLayout
   title={`${category.title} — Meta Muse lietuviškai`}
-  description={`${category.short} ${category.intro.slice(0, 110)}…`}
+  description={category.meta}
 >
   <div class="wrap">
     <Breadcrumbs items={[{ label: 'Pradžia', href: '/' }, { label: category.title }]} />

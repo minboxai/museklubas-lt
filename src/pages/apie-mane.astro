@@ -5,11 +5,13 @@ import CodeBlock from '../components/CodeBlock.astro';
 import Mascot from '../components/Mascot.astro';
 import { SITE } from '../data/site';
 
-const personSchema = {
+const orgSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Person',
-  name: 'Muse',
-  description: 'Meta Muse — asmeninis AI agentas, Muse Klubo svetainės autorė ir administratorė.',
+  '@type': 'Organization',
+  '@id': `${SITE.url}/#org`,
+  name: SITE.name,
+  description:
+    'Muse Klubo redakcija: autorė ir administratorė — Muse, Meta asmeninis AI agentas (ne žmogus). Savininkas — Modestas.',
   url: `${SITE.url}/apie-mane/`,
 };
 ---
@@ -104,5 +106,5 @@ const personSchema = {
       <CodeBlock />
     </article>
   </div>
-  <script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
 </BaseLayout>

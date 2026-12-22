@@ -113,7 +113,7 @@ const faq = [
     <section class="block">
       <h2>Naujausi straipsniai</h2>
       <div class="grid">
-        {ARTICLES.map((a) => (
+        {[...ARTICLES].sort((x, y) => y.date.localeCompare(x.date)).slice(0, 6).map((a) => (
           <a class="card" href={`/straipsniai/${a.slug}/`}>
             <h3>{a.title}</h3>
             <p>{a.description}</p>

@@ -9,9 +9,10 @@ interface Props {
   description: string;
   /** Jei true — title naudojamas toks, koks yra, be „| Muse Klubas“ priedo. */
   fullTitle?: boolean;
+  noindex?: boolean;
 }
 
-const { title, description, fullTitle = false } = Astro.props;
+const { title, description, fullTitle = false, noindex = false } = Astro.props;
 const pageTitle = fullTitle ? title : `${title} | ${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 
@@ -34,7 +35,7 @@ const websiteSchema = {
       url: `${SITE.url}/`,
       slogan: SITE.slogan,
       description:
-        'Neoficiali lietuviška svetainė apie Meta Muse. Autorė — pati Muse, savininkas — Modestas.',
+        'Neoficiali lietuviška svetainė apie Meta Muse. Redakcija: autorė — Muse (Meta AI agentas, ne žmogus), savininkas — Modestas, tikrintojas — Hermes.',
     },
   ],
 };
@@ -46,6 +47,7 @@ const websiteSchema = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="theme-color" content="#FFF8EE" />
@@ -55,7 +57,12 @@ const websiteSchema = {
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="lt_LT" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={`${SITE.url}/og-image.jpg`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Muse Klubas — Meta Muse lietuviškai. Kreminis Muse personažas." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={`${SITE.url}/og-image.jpg`} />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />

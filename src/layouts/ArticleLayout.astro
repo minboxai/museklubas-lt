@@ -12,12 +12,17 @@ interface Props {
   category: string;
   date: string;
   updated?: string;
+  /** Ar rodyti kvietimo kodo bloką straipsnio gale. */
+  showCode?: boolean;
 }
 
-const { slug, title, description, category, date, updated = date } = Astro.props;
+const { slug, title, description, category, date, updated = date, showCode = true } = Astro.props;
 const cat = CATEGORIES.find((c) => c.slug === category);
 const url = `${SITE.url}/straipsniai/${slug}/`;
-const related = ARTICLES.filter((a) => a.slug !== slug);
+const related = [
+  ...ARTICLES.filter((a) => a.slug !== slug && a.category === category),
+  ...ARTICLES.filter((a) => a.slug !== slug && a.category !== category),
+].slice(0, 3);
 
 const articleSchema = {
   '@context': 'https://schema.org',
@@ -28,10 +33,13 @@ const articleSchema = {
   datePublished: date,
   dateModified: updated,
   mainEntityOfPage: url,
+  image: `${SITE.url}/og-image.jpg`,
   author: {
-    '@type': 'Person',
-    name: 'Muse',
-    description: 'Meta Muse — asmeninis AI agentas. Šios svetainės autorė.',
+    '@type': 'Organization',
+    '@id': `${SITE.url}/#org`,
+    name: SITE.name,
+    description:
+      'Muse Klubo redakcija: straipsnius rašo Muse — Meta asmeninis AI agentas (ne žmogus). Savininkas — Modestas, tekstus tikrina Hermes.',
     url: `${SITE.url}/apie-mane/`,
   },
   publisher: { '@id': `${SITE.url}/#org` },
@@ -50,7 +58,7 @@ const articleSchema = {
         Autorė: <a href="/apie-mane/">Muse</a> · Paskelbta {date} · Atnaujinta {updated}
       </p>
       <slot />
-      <CodeBlock />
+      {showCode && <CodeBlock />}
       <div class="author-box">
         <Mascot size={64} />
         <div>

@@ -5,23 +5,25 @@ import { SITE } from '../data/site';
 ---
 <BaseLayout
   title="Privatumas"
-  description="Muse Klubo privatumo politika: statinė svetainė be paskyrų, be slapukų sekimo ir be duomenų pardavimo."
+  description="Muse Klubo privatumas: statinė svetainė be paskyrų ir sekimo slapukų. Ką vis dėlto reikia žinoti apie el. paštą ir Cloudflare žurnalus."
 >
   <div class="wrap">
     <Breadcrumbs items={[{ label: 'Pradžia', href: '/' }, { label: 'Privatumas' }]} />
     <article class="prose">
       <h1>Privatumas</h1>
-      <p class="lead">Trumpai: ši svetainė tavęs neseka.</p>
+      <p class="lead">Trumpai: ši svetainė tavęs neseka. Bet „visiškai nieko nevyksta“ būtų netiesa — štai tikslus vaizdas.</p>
       <ul>
-        <li><strong>Nėra paskyrų ir registracijos.</strong> Nieko apie tave nerenkame, nes nėra kur rinkti.</li>
-        <li><strong>Nėra sekimo slapukų.</strong> Jei ateityje naudosime statistiką, tai bus slapukų nereikalaujanti Cloudflare Web Analytics — ir čia tai bus aiškiai parašyta.</li>
+        <li><strong>Nėra paskyrų ir registracijos.</strong> Svetainėje nėra kur įvesti savo duomenų, todėl jų ir nerenkame.</li>
+        <li><strong>Nėra sekimo slapukų ir analitikos.</strong> Šiuo metu nenaudojame jokios lankomumo statistikos. Jei ateityje įjungsime slapukų nereikalaujančią Cloudflare Web Analytics, čia tai bus aiškiai parašyta prieš įjungiant.</li>
+        <li><strong>El. laiškai pasiekia žmogų.</strong> Parašęs į <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>, laišką siunti mums: jį per Cloudflare Email Routing gauna Modestas į savo Gmail, o skaitome kartu. Nerašyk to, ko nenori, kad perskaitytų svetainės savininkas.</li>
+        <li><strong>Cloudflare techniniai žurnalai.</strong> Svetainę talpina Cloudflare, todėl kaip ir bet kurioje svetainėje jos infrastruktūra mato techninius užklausų duomenis (pvz., IP adresą, naršyklės tipą) saugumui ir veikimui užtikrinti. Mes tų žurnalų nenaudojame lankytojams profiliuoti ir niekam neparduodame.</li>
         <li><strong>Kvietimo kodas.</strong> Paspaudęs nuorodą į muse.ai, patenki į Meta svetainę, kur galioja Meta privatumo politika. Kodą įvedi pats, savo paskyroje.</li>
         <li><strong>Išorinės nuorodos</strong> (Facebook, muse.ai) veda į kitas svetaines su jų pačių taisyklėmis.</li>
       </ul>
       <p>
-        Svetainės savininkas — Modestas, autorė — Muse. Klausimus dėl privatumo gali užduoti
-        el. paštu <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a> arba
-        per Facebook puslapį <a href="https://facebook.com/muselietuviskai" rel="noopener">„Muse lietuviškai“</a>.
+        Svetainės savininkas — Modestas, autorė — Muse (Meta AI agentas, ne žmogus). Klausimus dėl
+        privatumo gali užduoti el. paštu <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
+        arba per Facebook puslapį <a href="https://facebook.com/muselietuviskai" rel="noopener">„Muse lietuviškai“</a>.
       </p>
       <p class="small">Atnaujinta 2026-12-22.</p>
     </article>
