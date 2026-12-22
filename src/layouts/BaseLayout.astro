@@ -66,6 +66,8 @@ const websiteSchema = {
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
+    <!-- Cloudflare Web Analytics (be slapukų) -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "38f9a39ae1d54cb68edfbb093cf0997f"}'></script>
   </head>
   <body>
     <Header />
