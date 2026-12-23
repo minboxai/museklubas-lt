@@ -1,11 +1,27 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
-import { ARTICLES, type Category } from '../data/site';
+import { ARTICLES, SITE, type Category } from '../data/site';
 
 interface Props { category: Category; }
 const { category } = Astro.props;
 const articles = ARTICLES.filter((a) => a.category === category.slug);
+const collectionSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: category.title,
+  description: category.meta,
+  url: `${SITE.url}/${category.slug}/`,
+  inLanguage: 'lt-LT',
+  isPartOf: { '@id': `${SITE.url}/#website` },
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: articles.map((a, i) => ({
+      '@type': 'ListItem', position: i + 1, name: a.title,
+      url: `${SITE.url}/straipsniai/${a.slug}/`,
+    })),
+  },
+};
 ---
 <BaseLayout
   title={`${category.title} — Meta Muse lietuviškai`}
@@ -42,4 +58,5 @@ const articles = ARTICLES.filter((a) => a.category === category.slug);
       )}
     </div>
   </div>
+  <script type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
 </BaseLayout>

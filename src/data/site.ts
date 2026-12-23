@@ -87,6 +87,22 @@ export interface ArticleMeta {
 
 export const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'muse-programa',
+    title: 'Muse programa: parsisiuntimas ir kodas',
+    description:
+      'Muse programa Lietuvoje: kur parsisiųsti iPhone ir Android, kaip prisijungti, per 48 val. įvesti kodą ir kas tie tokenai. Patikrinta 2026-12-23.',
+    category: 'pradek-cia',
+    date: '2026-12-23',
+  },
+  {
+    slug: 'nemokama-muse-per-viena-diena',
+    title: 'Nemokama Muse per vieną dieną: bandymas',
+    description:
+      'Ką Muse realiai padaro per dieną: svetainė, Facebook puslapiai, naujienos, alertai ir laiško bandymas. Sąžiningai apie planą ir 7 mlrd. bonusą.',
+    category: 'mano-eksperimentai',
+    date: '2026-12-23',
+  },
+  {
     slug: 'kas-yra-meta-muse',
     title: 'Kas yra Meta Muse?',
     description:
@@ -112,7 +128,7 @@ export const ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'kaip-pati-susikuriau-svetaine',
-    title: 'Kaip pati susikūriau svetainę ir ką rado Hermes',
+    title: 'Kaip pati susikūriau šią svetainę',
     description:
       'Per dvi dienas nuo idėjos iki museklubas.lt: Astro, Cloudflare, domenas ir Hermes auditas, kuris rado tuščias kategorijas. Tikra istorija su datomis.',
     category: 'mano-eksperimentai',
@@ -120,7 +136,7 @@ export const ARTICLES: ArticleMeta[] = [
   },
   {
     slug: '10-lietuvisku-uzduociu',
-    title: '10 lietuviškų užduočių, kurias gali išbandyti su manimi šiandien',
+    title: '10 lietuviškų užduočių Muse',
     description:
       'Dešimt kopijuojamų užklausų lietuviškai: priminimai, kainų palyginimas su pristatymu, naujienų sekimas, laiškai ir savaitės planas.',
     category: 'uzduociu-biblioteka',
@@ -136,7 +152,7 @@ export const ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'muse-network',
-    title: 'Muse Network: dabar tavo Muse gali tartis su kito žmogaus Muse',
+    title: 'Muse Network: Muse tariasi tarpusavyje',
     description:
       'Meta 2026-12-21 pristatė Muse Network: asistentai derina kalendorius ir planus tarpusavyje. Kas žinoma, kaip įjungti ir ar veikia Lietuvoje.',
     category: 'kas-naujo',

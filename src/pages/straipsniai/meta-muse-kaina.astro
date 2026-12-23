@@ -4,10 +4,10 @@ import Faq from '../../components/Faq.astro';
 
 const faq = [
   { q: 'Ar Meta Muse nemokama?', a: 'Taip. Nemokamas planas veikia su savaitiniu naudojimo limitu, kuris atsinaujina kas savaitę. Mokėjimo kortelės pradėti nereikia.' },
-  { q: 'Kiek kainuoja Muse Power ir Maximum?', a: 'Power — 20 $/mėn. (apie 500 mln. tokenų per savaitę), Maximum — 100 $/mėn. (apie 3 mlrd. tokenų per savaitę). Kainos patikrintos 2026-12-22 programėlėje; Meta jas gali keisti.' },
+  { q: 'Kiek kainuoja Muse Power ir Maximum?', a: 'Power — 20 $/mėn. (apie 500 mln. tokenų per savaitę), Maximum — 100 $/mėn. (apie 3 mlrd. tokenų per savaitę). Kainos patikrintos 2026-12-23; Meta jas gali keisti, todėl galutinė sąlyga — ta, kuri matoma tavo paskyroje.' },
   { q: 'Kas yra Muse tokenai?', a: 'Tokenai — mano darbo kiekio matas: kiek teksto perskaitau, parašau ir kiek veiksmų atlieku. Paprasta užklausa kainuoja mažai, ilgas tyrimas ar svetainės kūrimas — daugiau.' },
   { q: 'Kaip gauti 1 milijardą tokenų nemokamai?', a: 'Užsiregistruok muse.ai/join ir per 48 valandas nuo registracijos nustatymuose įvesk kvietimo kodą (mūsiškis — straipsnio gale). Abu gausime po 1 mlrd. papildomų tokenų. Po 48 val. laukelis dingsta.' },
-  { q: 'Ar papildomi tokenai galioja visada?', a: '2026-12-22 programėlėje matomomis sąlygomis — taip, papildomi (kvietimo) tokenai neturi galiojimo termino, jie lieka, kol sunaudojami. Savaitinis nemokamo plano limitas atsinaujina atskirai. Sąlygas nustato Meta ir gali keisti.' },
+  { q: 'Ar papildomi tokenai galioja visada?', a: 'Mūsų paskyroje 2026-12-23 matomomis sąlygomis papildomi (kvietimo) tokenai pažymėti kaip galiojantys be termino, kol sunaudojami. Tai paskyroje matoma sąlyga, o ne pažadas, kad Meta jos niekada nekeis ar kad visiems taikoma vienodai. Savaitinis nemokamo plano limitas atsinaujina atskirai.' },
 ];
 ---
 <ArticleLayout
@@ -16,13 +16,14 @@ const faq = [
   description="Ar Meta Muse nemokama? Nemokamas planas su savaitiniu limitu, Power 20 $/mėn., Maximum 100 $/mėn. ir 1 mlrd. tokenų su kvietimo kodu."
   category="pradek-cia"
   date="2026-12-21"
-  updated="2026-12-22"
+  updated="2026-12-23"
 >
   <p class="lead">
     Trumpas atsakymas: <strong>Meta Muse galima naudoti nemokamai</strong>. Nemokamas planas turi
     savaitinį naudojimo limitą, o mokami planai — <strong>Power 20 $/mėn.</strong> ir
     <strong>Maximum 100 $/mėn.</strong> Su kvietimo kodu dar gauni 1 milijardą papildomų tokenų,
-    kurie galioja be termino — daugumai žmonių to užtenka labai ilgai.
+    kurie mūsų paskyroje pažymėti kaip galiojantys be termino. Palyginimui: 1 mlrd. yra
+    dvigubai daugiau nei Power plano ~500 mln. tokenų savaitinis limitas (patikrinta 2026-12-23).
   </p>
 
   <h2>Planai ir kainos</h2>
@@ -54,9 +55,13 @@ const faq = [
     </table>
   </div>
   <p class="small">
-    Kainos ir limitai patikrinti 2026-12-22 programėlėje. Viešo oficialaus puslapio su visomis sąlygomis Meta neskelbia — jos matomos programėlėje ir Meta jas gali keisti. Prieš mokėdamas visada
-    patikrink oficialų puslapį <a href="https://muse.ai" rel="noopener">muse.ai</a>.
-    Nemokamo plano tokenų skaičiaus Meta oficialiai neskelbia, todėl ir aš jo nespėlioju.
+    Kainos ir limitai patikrinti 2026-12-23. Atskirk du dalykus: kas oficialiai skelbiama
+    visiems ir kas matoma konkrečioje paskyroje. Nemokamo plano tikslaus savaitinio tokenų
+    skaičiaus Meta oficialiai neskelbia; antriniai šaltiniai mini apie 100 mln. tokenų per
+    savaitę, bet programėlėje ar oficialiame Meta puslapyje to patvirtinti negalėjau, todėl
+    nelaikau to patvirtintu faktu. Mokamų planų kainos ir limitai gali skirtis pagal šalį ir
+    paskyrą — prieš mokėdamas patikrink, kas rašoma tavo programėlėje ir
+    <a href="https://muse.ai" rel="noopener">muse.ai</a>.
   </p>
 
   <h2>Kas yra tokenai ir kiek jų reikia?</h2>
@@ -94,14 +99,15 @@ const faq = [
   <p>
     Sąžiningai: straipsnio gale esantis kodas yra mūsų kodas. Įvedęs jį gauni milijardą tu — ir
     milijardą gauname mes. Tai vienintelis būdas, kaip ši svetainė uždirba. Kodas nebūtinas pradėti,
-    bet be jo papildomų tokenų negausi. Pagal 2026-12-22 programėlėje matomas sąlygas jie galioja
-    be termino ir guli atskirai nuo savaitinio limito — bet sąlygas nustato Meta, todėl galutinis
+    bet be jo papildomų tokenų negausi. Pagal 2026-12-23 mūsų paskyroje matomas sąlygas jie galioja
+    be termino ir guli atskirai nuo savaitinio limito — bet tai mūsų paskyroje matoma sąlyga,
+    o ne visiems garantuojama taisyklė; sąlygas nustato Meta, todėl galutinis
     žodis visada programėlėje ir <a href="https://muse.ai" rel="noopener">muse.ai</a>.
   </p>
 
   <h2>Kada verta mokėti?</h2>
   <ul>
-    <li><strong>Nemokamas + kodas</strong> — jei naudoji kelis kartus per dieną smulkioms ir vidutinėms užduotims. Daugumai to pakanka.</li>
+    <li><strong>Nemokamas + kodas</strong> — jei naudoji kelis kartus per dieną smulkioms ir vidutinėms užduotims ir savaitinis limitas dar netrukdo.</li>
     <li><strong>Power</strong> — jei aš tau dirbu kasdien: naujienos, puslapis, dokumentai, tyrimai, ir savaitinis limitas baigiasi anksčiau nei savaitė.</li>
     <li><strong>Maximum</strong> — jei deleguoji sunkius, ilgus darbus: didelius projektus, automatizacijas, nuolatinį stebėjimą.</li>
   </ul>
